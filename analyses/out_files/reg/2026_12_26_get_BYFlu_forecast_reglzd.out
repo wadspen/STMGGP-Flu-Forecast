@@ -107,32 +107,32 @@ This is cmdstanr version 0.9.0
 Running MCMC with 1 chain...
 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: lkj_corr_cholesky_lpdf: Random variable[2] is 0, but must be positive! (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 293, column 2 to column 31)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
@@ -148,12 +148,12 @@ Chain 1 but if this warning occurs often then your model may be either severely 
 Chain 1 
 Chain 1 Iteration:    1 / 2000 [  0%]  (Warmup) 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
-Chain 1 Exception: cholesky_decompose: A is not symmetric. A[1,2] = -nan, but A[2,1] = -nan (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 215, column 2 to column 55)
+Chain 1 Exception: cholesky_decompose: Matrix m is not positive definite (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 212, column 2 to column 53)
 Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
@@ -163,6 +163,11 @@ Chain 1 If this warning occurs sporadically, such as for highly constrained vari
 Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
 Chain 1 
 Chain 1 Iteration:   10 / 2000 [  0%]  (Warmup) 
+Chain 1 Informational Message: The current Metropolis proposal is about to be rejected because of the following issue:
+Chain 1 Exception: lkj_corr_cholesky_lpdf: Random variable[5] is 0, but must be positive! (in '/tmp/RtmpW4e5lW/model-3c33c1b79e4ee.stan', line 293, column 2 to column 31)
+Chain 1 If this warning occurs sporadically, such as for highly constrained variable types like covariance matrices, then the sampler is fine,
+Chain 1 but if this warning occurs often then your model may be either severely ill-conditioned or misspecified.
+Chain 1 
 Chain 1 Iteration:   20 / 2000 [  1%]  (Warmup) 
 Chain 1 Iteration:   30 / 2000 [  1%]  (Warmup) 
 Chain 1 Iteration:   40 / 2000 [  2%]  (Warmup) 
@@ -363,7 +368,7 @@ Chain 1 Iteration: 1970 / 2000 [ 98%]  (Sampling)
 Chain 1 Iteration: 1980 / 2000 [ 99%]  (Sampling) 
 Chain 1 Iteration: 1990 / 2000 [ 99%]  (Sampling) 
 Chain 1 Iteration: 2000 / 2000 [100%]  (Sampling) 
-Chain 1 finished in 26004.7 seconds.
+Chain 1 finished in 21757.4 seconds.
 Warning: 1000 of 1000 (100.0%) transitions hit the maximum treedepth limit of 10.
 See https://mc-stan.org/misc/warnings for details.
 
@@ -379,3 +384,534 @@ See https://mc-stan.org/misc/warnings for details.
 ℹ Use `summarise(.groups = "drop_last")` to silence this message.
 ℹ Use `summarise(.by = c(season_week, season, rep))` for per-operation grouping
   (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by location_name and rep.
+ℹ Output is grouped by location_name.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(location_name, rep))` for per-operation grouping
+  (`?dplyr::dplyr_by`) instead.
+Warning message:
+Dropping 'draws_df' class as required metadata was removed. 
+> forecasts <- forcs[[1]]
+> forc_grid_preds <- forcs[[2]]
+> 
+> locations <- dat |> 
++   dplyr::select(location, location_name) |> 
++   unique() |> 
++   arrange(location)
+> 
+> 
+> 
+> rec_file <- paste0("./forecasts/reg/", ref_date, "-", team_name, ".csv")
+> write.csv(forecasts, rec_file, row.names = FALSE)
+> 
+> draws_file <- paste0("./forecast_draws/reg/", ref_date, "-", team_name, ".csv")
+> write.csv(forc_grid_preds, draws_file, row.names = FALSE)
+> 
+> 
+> #this will save the forecast submission to the forked repo. Be careful if you save directly to avoid
+> #saving over a previously pushed submission. Doing so will lead to problems submitting forecasts to github
+> 
+> # DO NOT SUBMIT NEG_BIN PREDICTIONS (at least for now)
+> # submission_file <- paste0("../../FluSight-forecast-hub/model-output/", 
+> #                           team_name, "/", ref_date, "-", team_name, ".csv")
+> # write.csv(forecasts, submission_file, row.names = FALSE)
+> 
+> 
+> 
+> image_file <- paste0("./forecast_plots/reg/", ref_date, "-", team_name, ".pdf")
+> pdf(
++   file = image_file,
++   width = 16,
++   height = 8,
++   onefile = TRUE
++ )
+> 
+> for (l in 1:nrow(locations)) {
++   loc <- locations$location[l]
++   loc_name <- locations$location_name[l]
++   q_plot <- forecasts |>
++     filter(target == "wk inc flu hosp", output_type == "quantile") |> 
++     mutate(prop = paste0("p", output_type_id)) |> 
++     dplyr::select(-output_type_id) |> 
++     pivot_wider(names_from = "prop") |> 
++     filter(location == loc) |> 
++     ggplot() +
++     geom_ribbon(aes(x = target_end_date, ymin = p0.01, ymax = p0.99), fill = "darkred") +
++     geom_ribbon(aes(x = target_end_date, ymin = p0.025, ymax = p0.975), fill = "red") +
++     geom_ribbon(aes(x = target_end_date, ymin = p0.25, ymax = p0.75), fill = "pink") +
++     geom_line(aes(x = target_end_date, y = p0.5), colour = "purple", size = 2) +
++     geom_point(data = cl_dat |> 
++               filter(!is.na(date), 
++                 location == loc, season == 2026) |> 
++               mutate(date = as.Date(date)),
++               aes(x = date, y = rate), size = 3) +
++     ggtitle(loc_name) +
++     xlab("Date") +
++     ylab("Hospitalizations") +
++     theme_bw() +
++     theme(axis.text = element_text(size = 18),
++           axis.title = element_text(size = 22),
++           title = element_text(size = 32))
++   
++   s_plot <- forecasts |>
++     filter(target == "wk inc flu hosp", output_type == "sample", location == loc) |> 
++     group_by(reference_date, target, horizon, target_end_date, location) |> 
++     summarise(med = median(value),
++               upp = quantile(value, probs = 0.975),
++               low = quantile(value, probs = 0.025)) |> 
++     mutate(target_end_date = as.Date(target_end_date)) |> 
++     ggplot() +
++     geom_ribbon(aes(x = target_end_date, ymin = low, ymax = upp), fill = "pink") +
++     geom_line(aes(x = target_end_date, y = med), colour = "purple", size = 2) +
++     geom_point(data = cl_dat |> 
++                 filter(!is.na(date), 
++                   location == loc, season == 2026) |> 
++                 mutate(date = as.Date(date)),
++                 aes(x = date, y = rate), size = 3) +
++     theme_bw()
++ 
++   t_plot <- forecasts |> 
++   filter(target == "wk flu hosp rate change", location == loc) |> 
++   mutate(Trend = output_type_id) |> 
++   ggplot() +
++   geom_col(aes(x = target_end_date, y = value, fill = Trend)) +
++   theme_bw() +
++   xlab("Date") +
++     ylab("Hospitalizations") +
++     theme_bw() +
++     theme(axis.text = element_text(size = 18),
++           axis.title = element_text(size = 22),
++           title = element_text(size = 22),
++           legend.text = element_text(size = 15))
++   
++   p_plot <- forecasts |> 
++   filter(target == "peak week inc flu hosp", location == loc) |> 
++   # group_by(output_type_id) |> 
++   # summarise(sum_probs = mean(value)) |> 
++   mutate(date = as.Date(output_type_id)) |> 
++   ggplot() +
++   geom_col(aes(x = date, y = value)) +
++   ggtitle("Peak Week Probabilities") +
++   xlab("Date") +
++   ylab("") +
++   theme_bw() +
++   theme(axis.text = element_text(size = 18),
++         axis.title = element_text(size = 22),
++         title = element_text(size = 27))
++ 
++ 
++   print((q_plot + s_plot) / (p_plot + t_plot))
++ }
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+`summarise()` has regrouped the output.
+ℹ Summaries were computed grouped by reference_date, target, horizon,
+  target_end_date, and location.
+ℹ Output is grouped by reference_date, target, horizon, and target_end_date.
+ℹ Use `summarise(.groups = "drop_last")` to silence this message.
+ℹ Use `summarise(.by = c(reference_date, target, horizon, target_end_date,
+  location))` for per-operation grouping (`?dplyr::dplyr_by`) instead.
+Warning message:
+Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead. 
+> 
+> dev.off()
+null device 
+          1 
+> 
+> # DO NOT SUBMIT NEG_BIN PREDICTIONS (at least for now)
+> # library(hubValidations)
+> # hubValidations::validate_model_metadata(
+> #     hub_path="../../FluSight-forecast-hub/",
+> #     file_path="BYFlu-STMGGP.yml")
+> 
+> # Sys.setenv(TZDIR = path.expand("~/zoneinfo"))
+> # validations <- validate_submission(
+> #     hub_path = "../../FluSight-forecast-hub/",
+> #     file_path = "BYFlu-STMGGP/2026-10-10-BYFlu-STMGGP.csv")
+> 
+> # check_for_errors(validations)
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+> 
+>   
+> 
+> proc.time()
+     user    system   elapsed 
+22300.199   110.618 22150.589 
